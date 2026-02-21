@@ -30,6 +30,14 @@ class Program
                     Console.WriteLine();
                     break;
                 case 2:
+                    int item = Prompt("Select item (1-3): ");
+                    switch (item)
+                    {
+                        case 1: item1.Update(); break;
+                        case 2: item2.Update(); break;
+                        case 3: item3.Update(); break;
+                    }
+                    Console.WriteLine($"Updated Item {item}.\n");
                     break;
             }
         }

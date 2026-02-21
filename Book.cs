@@ -20,4 +20,10 @@ public class Book
     {
         return $"Title={Title}, Pages={PageCount}, Completed={Complete}";
     }
+
+    /* Update completion status (toggle between true/false) */
+    public void Update()
+    {
+        Complete = !Complete;
+    }
 }
