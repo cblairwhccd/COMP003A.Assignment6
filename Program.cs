@@ -2,7 +2,32 @@
 
 class Program
 {
+    static int Prompt(string prompt)
+    {
+        Console.Write(prompt);
+        return int.Parse(Console.ReadLine());
+    }
+
     static void Main()
     {
+        Book item1 = new Book("Atomic Habits", 320, false);
+        Book item2 = new Book("Clean Code", 464, true);
+        Book item3 = new Book("The Pragmatic Programmer", 352, false);
+
+        Console.WriteLine("1. Display All");
+        Console.WriteLine("2. Update One Item");
+        Console.WriteLine("3. Exit");
+        int choice;
+        while ((choice = Prompt("Enter choice: ")) != 3)
+        {
+            switch (choice)
+            {
+                case 1:
+                    break;
+                case 2:
+                    break;
+            }
+        }
+        Console.WriteLine("Program ended.");
     }
 }
