@@ -23,6 +23,11 @@ class Program
             switch (choice)
             {
                 case 1:
+                    Console.WriteLine();
+                    Console.WriteLine($"Item 1: {item1.Format()}");
+                    Console.WriteLine($"Item 2: {item2.Format()}");
+                    Console.WriteLine($"Item 3: {item3.Format()}");
+                    Console.WriteLine();
                     break;
                 case 2:
                     break;
