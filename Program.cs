@@ -2,12 +2,14 @@
 
 class Program
 {
+    /* Prompt for integer */
     static int Prompt(string prompt)
     {
         Console.Write(prompt);
         return int.Parse(Console.ReadLine());
     }
 
+    /* Tracks completion of three books, each identified by title and page count. */
     static void Main()
     {
         Book item1 = new Book("Atomic Habits", 320, false);
